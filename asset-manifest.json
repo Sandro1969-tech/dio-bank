@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sandro1969-tech/dio-bank/static/css/main.e6c13ad2.css",
+    "main.js": "/Sandro1969-tech/dio-bank/static/js/main.afd6ddc7.js",
+    "static/js/453.bce9d7dc.chunk.js": "/Sandro1969-tech/dio-bank/static/js/453.bce9d7dc.chunk.js",
+    "index.html": "/Sandro1969-tech/dio-bank/index.html",
+    "main.e6c13ad2.css.map": "/Sandro1969-tech/dio-bank/static/css/main.e6c13ad2.css.map",
+    "main.afd6ddc7.js.map": "/Sandro1969-tech/dio-bank/static/js/main.afd6ddc7.js.map",
+    "453.bce9d7dc.chunk.js.map": "/Sandro1969-tech/dio-bank/static/js/453.bce9d7dc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.afd6ddc7.js"
+  ]
+}
