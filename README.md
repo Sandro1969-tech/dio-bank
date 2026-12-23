@@ -66,6 +66,41 @@ https://sandro1969-tech.github.io/dio-bank/
 Sandro
 
 Projeto desenvolvido durante os estudos na Digital Innovation One (DIO).
+# 🏦 DIO Bank — Desafio da Nathally
+
+Aplicação web desenvolvida como parte do **Desafio DIO Bank**, implementando fluxo completo de autenticação, gerenciamento de estado global com Context API, persistência no navegador com `localStorage`, controle de acesso às rotas e testes automatizados.
+
+---
+
+## ✅ Funcionalidades Implementadas
+
+| Desafio da Nathally | Situação |
+| :--- | :---: |
+| Validação de e-mail e senha | ✅ |
+| Testes unitários | ✅ |
+| Context API | ✅ |
+| `localStorage` | ✅ |
+| Página do usuário | ✅ |
+| Controle de acesso | ✅ |
+| Testes da página | ✅ |
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **React**
+- **TypeScript**
+- **Context API**
+- **localStorage**
+- **Jest / Testing Library** *(para testes unitários e da página)*
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/Sandro1969-tech/SEU-REPOSITORIO.git](https://github.com/Sandro1969-tech/SEU-REPOSITORIO.git)
 
 
 
